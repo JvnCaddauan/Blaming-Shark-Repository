@@ -32,13 +32,15 @@ public with sharing class CreateLead_Invocable {
 
             // // Validate input parameters using LoanApplicationValidator class
             message += LoanApplicationValidator.checkDuplicateLead(input);
-            message += '; ' + LoanApplicationValidator.validateEmail(input.email);
-            message += '; ' + LoanApplicationValidator.validateMobilePhone(input.phone);
-            message += '; ' + LoanApplicationValidator.validateLoanAmount(input.loanAmount);
+            message += LoanApplicationValidator.validateEmail(input.email);
+            message += LoanApplicationValidator.validateMobilePhone(input.phone);
+            message += LoanApplicationValidator.validateLoanAmount(input.loanAmount);
 
             if(!String.isBlank(message)) {
                 output.status = 'Failed';
                 output.errorMessage = message;
+
+                outputInstance.add(output);
                 return outputInstance;
             }
 
@@ -56,10 +58,10 @@ public with sharing class CreateLead_Invocable {
                 lead.Loan_Type__c = input.loanType;
 
                 leadList.add(lead);
-            }
 
-            // Request to create lead record
-            LeadService.createLeadRecord(leadList);
+                // Request to create lead record
+                LeadService.createLeadRecord(leadList);
+            }
         }
         return outputInstance;
     }
