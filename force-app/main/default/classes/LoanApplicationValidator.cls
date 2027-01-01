@@ -15,7 +15,7 @@ public inherited sharing class LoanApplicationValidator {
             WHERE Email = :input.email 
             AND FirstName = :input.firstName
             AND LastName = :input.LastName 
-            AND Phone = :input.phone
+            AND MobilePhone = :input.phone
             WITH USER_MODE
             LIMIT 1
         ];
