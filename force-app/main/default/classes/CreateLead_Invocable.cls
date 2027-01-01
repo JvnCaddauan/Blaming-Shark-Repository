@@ -18,7 +18,7 @@ public with sharing class CreateLead_Invocable {
 
         if(inputs.size() > 1) {
             LeadOutput output = new LeadOutput();
-            output.status = 'Error';
+            output.status = 'Failed';
             output.errorMessage = Constant.MULTIPLE_RECORDS_NOT_ALLOWED;
             
             outputInstance.add(output);
