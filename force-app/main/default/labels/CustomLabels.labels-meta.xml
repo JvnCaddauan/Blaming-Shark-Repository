@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Invalid_Loan_Amount</fullName>
+        <categories>Loan Application</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Invalid Loan Amount</shortDescription>
+        <value>Invalid loan amount. It must be greater than 0 and less than or equal to 1,000,000.</value>
+    </labels>
+    <labels>
+        <fullName>Invalid_Phone_Format</fullName>
+        <categories>Loan Application</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Invalid Phone Format</shortDescription>
+        <value>Invalid phone number format. Please provide a valid phone number.</value>
+    </labels>
+    <labels>
+        <fullName>Blank_Phone_Number</fullName>
+        <categories>Loan Application</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Blank Phone Number</shortDescription>
+        <value>Phone number is blank. Please provide a valid phone number.</value>
+    </labels>
+    <labels>
+        <fullName>Invalid_Email_Format</fullName>
+        <categories>Loan Application</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Invalid Email Format</shortDescription>
+        <value>Invalid email format. Please provide a valid email address.</value>
+    </labels>
+    <labels>
+        <fullName>Blank_Email_Address</fullName>
+        <categories>Loan Application</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Blank Email Address</shortDescription>
+        <value>Email address is blank. Please provide a valid email address.</value>
+    </labels>
+    <labels>
+        <fullName>Multiple_Records_Not_Allowed</fullName>
+        <categories>Loan Application</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Multiple Records Not Allowed</shortDescription>
+        <value>Only one lead record can be created at a time.</value>
+    </labels>
+</CustomLabels>
