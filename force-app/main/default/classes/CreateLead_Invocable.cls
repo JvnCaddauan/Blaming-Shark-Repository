@@ -60,7 +60,8 @@ public with sharing class CreateLead_Invocable {
                 leadList.add(lead);
 
                 // Request to create lead record
-                LeadService.createLeadRecord(leadList);
+                LeadOutput output = LeadService.createLeadRecord(leadList);
+                outputInstance.add(output);
             }
         }
         return outputInstance;
