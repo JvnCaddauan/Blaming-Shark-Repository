@@ -28,7 +28,7 @@ public inherited sharing class LeadService {
             Database.SaveResult fResult = result[0];
 
             output.status = 'Success';
-            output.errorMessage = '';
+            output.errorMessage = 'Your application has been submitted successfully.';
             output.LeadId = fResult.isSuccess() ? strippedLeadList[0].Id : null;
         }
         return output;
